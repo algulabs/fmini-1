@@ -45,7 +45,7 @@ Supports the new FM-1 versions (with the UC25HQ80 flash chip).
 | SMK-37 Elite | [fmini-1-smk37-elite-2.6.8.fwsc](https://github.com/loudmantrade/fmini-1/releases/download/v2.6.8/fmini-1-smk37-elite-2.6.8.fwsc) |
 | MKE-P37 | [fmini-1-smk37-mke-2.6.8.fwsc](https://github.com/loudmantrade/fmini-1/releases/download/v2.6.8/fmini-1-smk37-mke-2.6.8.fwsc) |
 
-All four packages were target-built. The FM-1 package was installed and its firmware version confirmed; physical dotted ARP/A-SYNC timing was not tested. The SMK-37 packages have not been tested on hardware.
+All four packages were target-built. FM-1 v2.6.8 was installed and the dotted ARP and A-SYNC delay were tested and work correctly on the device. The SMK-37 packages have not been tested on hardware.
 
 ## 3. Credits
 
